@@ -41,7 +41,7 @@ from telethon.errors import (
 # ================= [ 𝗖𝗢𝗡𝗙𝗜𝗚𝗨𝗥𝗔𝗧𝗜𝗢𝗡 ] =================
 API_ID = 32947209  # 𝗘𝗡𝗧𝗘𝗥 𝗬𝗢𝗨𝗥 𝗔𝗣𝗜_𝗜𝗗
 API_HASH = "e2015a5e5bbdaa2845df967791da2d45"
-BOT_TOKEN = "9255980479:AAFhk2LmLPUg2baRyBg3e2jIUkET28pbMd0"
+BOT_TOKEN = "9255980479:AAGw1AyRmFpzQi_z8Np7FqoVfgkBoNOeNVY"
 OWNER_ID = [8959877587, 8923985884]  # 𝗘𝗡𝗧𝗘𝗥 𝗬𝗢𝗨𝗥 𝗧𝗘𝗟𝗘𝗚𝗥𝗔𝗠 𝗨𝗦𝗘𝗥 𝗜𝗗
 DB_FILE = "dharuv_shivam_database.json"
 START_TIME = time.time()
